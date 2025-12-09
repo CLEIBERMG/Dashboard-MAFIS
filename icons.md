@@ -1,0 +1,13 @@
+<i class='bx  bx-arrow-in-right-square-half'></i>
+<i class='bx  bx-home-alt'></i>
+<i class='bx  bx-book'></i>
+<i class='bx  bx-cube'></i>
+<i class='bx  bx-home-alt'></i>
+<i class='bx  bx-cog'></i>
+<i class='bx  bx-x-circle'></i>
+<i class='bx  bx-x-circle'></i>
+<i class='bx  bx-x-circle'></i>
+<i class='bx  bx-x-circle'></i>
+<i class='bx  bx-x-circle'></i>
+<i class='bx  bx-x-circle'></i>
+<i class='bx  bx-x-circle'></i>
